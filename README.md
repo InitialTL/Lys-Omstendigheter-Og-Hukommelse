@@ -131,7 +131,7 @@ Hver deltaker gjennomfører alle tre betingelsene, motbalansert mellom gruppene 
 3. 30 sekunder med enkle regneoppgaver.
 4. Opptil 120 sekunder til å skrive inn de huskede objektene i ny, tilfeldig rekkefølge.
 
-Hver deltaker får individuell, lagret stokking. Etter alle tre runder kan deltakeren frivillig svare på to nøytrale spørsmål om opplevd effekt før vedkommende ser svarene sine, fasiten og regneoppgavetotalene. Fasit deles aldri ut før hele forsøket er fullført. 12 studiespråk er støttet for ordlistene; flere av de siste seks språkene bruker fremdeles engelske grensesnitttekster og trenger språklig pilotkontroll.
+Hver deltaker får individuell, lagret stokking. Etter alle tre runder kan deltakeren frivillig svare på to nøytrale spørsmål om opplevd effekt før vedkommende ser svarene sine, fasiten og regneoppgavetotalene. Fasit deles aldri ut før hele forsøket er fullført. 13 studiespråk er støttet for ordlistene; flere av de siste seks språkene bruker fremdeles engelske grensesnitttekster og trenger språklig pilotkontroll.
 
 **Nytt i 2.7:** Regneoppgavenes spørsmålstegn har samme dempede farge som resten av likningen. De tre hukommelsesrundene er lagret på serveren før de valgfrie spørsmålene vises. Skjemaet har nå en serverkontrollert svarfrist på 90 sekunder, og resultatene vises automatisk etter utløpet. Manglende spørreskjemasvar skilles fra bevisst «Hopp over». Se [protokoll 2.7](docs/PROTOCOL_V27.md). Tidligere resultater beholdes med sin opprinnelige versjonsmerking. Dette er ikke en måling av placeboeffekt.
 
