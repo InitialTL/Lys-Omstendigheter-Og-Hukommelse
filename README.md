@@ -1,26 +1,36 @@
 # Hukommelse LM — pilotprotokoll 2.7 · programvare 2.7.7
 
 ## Bilder fra forsøket
-<img width="253" height="496" alt="Skjermbilde 2026-12-15 144959" src="https://github.com/user-attachments/assets/ecd41420-a226-4bcb-a0a1-f0ddd44e7024" />
-<img width="717" height="530" alt="Skjermbilde 2026-12-15 145033" src="https://github.com/user-attachments/assets/3a232340-f823-4fdf-b5c3-90f737f3967d" />
+<div align="center">
+  <img width="196" alt="Skjermbilde 2026-12-15 144959" src="https://github.com/user-attachments/assets/ecd41420-a226-4bcb-a0a1-f0ddd44e7024" />
+  <img width="556" alt="Skjermbilde 2026-12-15 145033" src="https://github.com/user-attachments/assets/3a232340-f823-4fdf-b5c3-90f737f3967d" />
+</div>
 
-<img width="323" height="206" alt="Skjermbilde 2026-12-15 145101" src="https://github.com/user-attachments/assets/aaca15de-3f2f-4ce8-bd9d-2c43337c6176" />
-<img width="401" height="343" alt="Skjermbilde 2026-12-15 145321" src="https://github.com/user-attachments/assets/2c52dd8e-7715-452c-8849-9763c46bb691" />
-<img width="540" height="425" alt="Skjermbilde 2026-12-15 145202" src="https://github.com/user-attachments/assets/7ad06803-70b7-48ae-a842-b37549c09aa7" />
-<img width="506" height="401" alt="Skjermbilde 2026-12-15 145502" src="https://github.com/user-attachments/assets/21a9391f-394b-4c61-8911-e68dca485c55" />
+<div align="center">
+  <img width="135" alt="Skjermbilde 2026-12-15 145101" src="https://github.com/user-attachments/assets/aaca15de-3f2f-4ce8-bd9d-2c43337c6176" />
+  <img width="168" alt="Skjermbilde 2026-12-15 145321" src="https://github.com/user-attachments/assets/2c52dd8e-7715-452c-8849-9763c46bb691" />
+  <img width="227" alt="Skjermbilde 2026-12-15 145202" src="https://github.com/user-attachments/assets/7ad06803-70b7-48ae-a842-b37549c09aa7" />
+  <img width="213" alt="Skjermbilde 2026-12-15 145502" src="https://github.com/user-attachments/assets/21a9391f-394b-4c61-8911-e68dca485c55" />
+</div>
 
-<img width="505" height="380" alt="Skjermbilde 2026-12-15 145751" src="https://github.com/user-attachments/assets/6126b6b9-09f5-4c73-9d4a-21d543000829" />
-<img width="506" height="362" alt="Skjermbilde 2026-12-15 145642" src="https://github.com/user-attachments/assets/30a6fdd6-cdea-4f50-bdb6-9df5ba0fe31d" />
-<img width="272" height="206" alt="Skjermbilde 2026-12-15 145528" src="https://github.com/user-attachments/assets/e09c6427-55e5-4bdc-b015-5e90baca6ea0" />
-<img width="491" height="409" alt="Skjermbilde 2026-12-15 145857" src="https://github.com/user-attachments/assets/96fd41db-f1fd-47d5-b871-dbd699608da0" />
+<div align="center">
+  <img width="216" alt="Skjermbilde 2026-12-15 145751" src="https://github.com/user-attachments/assets/6126b6b9-09f5-4c73-9d4a-21d543000829" />
+  <img width="216" alt="Skjermbilde 2026-12-15 145642" src="https://github.com/user-attachments/assets/30a6fdd6-cdea-4f50-bdb6-9df5ba0fe31d" />
+  <img width="116" alt="Skjermbilde 2026-12-15 145528" src="https://github.com/user-attachments/assets/e09c6427-55e5-4bdc-b015-5e90baca6ea0" />
+  <img width="210" alt="Skjermbilde 2026-12-15 145857" src="https://github.com/user-attachments/assets/96fd41db-f1fd-47d5-b871-dbd699608da0" />
+</div>
 
-<img width="385" height="524" alt="Skjermbilde 2026-12-15 150429" src="https://github.com/user-attachments/assets/446047a6-ecb6-44bb-bf24-12a24897f0ab" />
-<img width="511" height="447" alt="Skjermbilde 2026-12-15 150237" src="https://github.com/user-attachments/assets/f2f6ea61-1b54-4f49-b6f4-b003ced88d0e" />
-<img width="507" height="382" alt="Skjermbilde 2026-12-15 150204" src="https://github.com/user-attachments/assets/62b978c7-6567-4186-bbd1-ad364d62353d" />
-<img width="510" height="378" alt="Skjermbilde 2026-12-15 150048" src="https://github.com/user-attachments/assets/b10ecc30-fab6-469d-baf9-3006309f210b" />
+<div align="center">
+  <img width="153" alt="Skjermbilde 2026-12-15 150429" src="https://github.com/user-attachments/assets/446047a6-ecb6-44bb-bf24-12a24897f0ab" />
+  <img width="203" alt="Skjermbilde 2026-12-15 150237" src="https://github.com/user-attachments/assets/f2f6ea61-1b54-4f49-b6f4-b003ced88d0e" />
+  <img width="201" alt="Skjermbilde 2026-12-15 150204" src="https://github.com/user-attachments/assets/62b978c7-6567-4186-bbd1-ad364d62353d" />
+  <img width="202" alt="Skjermbilde 2026-12-15 150048" src="https://github.com/user-attachments/assets/b10ecc30-fab6-469d-baf9-3006309f210b" />
+</div>
 
-<img width="314" height="200" alt="Skjermbilde 2026-12-15 145946" src="https://github.com/user-attachments/assets/b8bc152d-abc7-43f0-b8dd-f0b784f4b90e" />
-<img width="387" height="519" alt="Skjermbilde 2026-12-15 150558" src="https://github.com/user-attachments/assets/4c70874d-ee27-4b80-88e7-e5c0cfc4e563" />
+<div align="center">
+  <img width="314" alt="Skjermbilde 2026-12-15 145946" src="https://github.com/user-attachments/assets/b8bc152d-abc7-43f0-b8dd-f0b784f4b90e" />
+  <img width="387" alt="Skjermbilde 2026-12-15 150558" src="https://github.com/user-attachments/assets/4c70874d-ee27-4b80-88e7-e5c0cfc4e563" />
+</div>
 
 ## Tilgjengelighet på mobil og språkvalg
 
