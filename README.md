@@ -21,7 +21,7 @@
 </div>
 
 <div align="center">
-  <img width="153" alt="Skjermbilde 2026-12-15 150429" src="https://github.com/user-attachments/assets/446047a6-ecb6-44bb-bf24-12a24897f0ab" />
+  <img width="153" alt="Skjermbilde 2026-12-15 150558" src="https://github.com/user-attachments/assets/4c70874d-ee27-4b80-88e7-e5c0cfc4e563" />
   <img width="203" alt="Skjermbilde 2026-12-15 150237" src="https://github.com/user-attachments/assets/f2f6ea61-1b54-4f49-b6f4-b003ced88d0e" />
   <img width="201" alt="Skjermbilde 2026-12-15 150204" src="https://github.com/user-attachments/assets/62b978c7-6567-4186-bbd1-ad364d62353d" />
   <img width="202" alt="Skjermbilde 2026-12-15 150048" src="https://github.com/user-attachments/assets/b10ecc30-fab6-469d-baf9-3006309f210b" />
@@ -29,7 +29,7 @@
 
 <div align="center">
   <img width="314" alt="Skjermbilde 2026-12-15 145946" src="https://github.com/user-attachments/assets/b8bc152d-abc7-43f0-b8dd-f0b784f4b90e" />
-  <img width="387" alt="Skjermbilde 2026-12-15 150558" src="https://github.com/user-attachments/assets/4c70874d-ee27-4b80-88e7-e5c0cfc4e563" />
+  <img width="385" alt="Skjermbilde 2026-12-15 150429" src="https://github.com/user-attachments/assets/446047a6-ecb6-44bb-bf24-12a24897f0ab" />
 </div>
 
 ## Tilgjengelighet på mobil og språkvalg
